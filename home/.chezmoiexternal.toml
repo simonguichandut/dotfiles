@@ -1,0 +1,60 @@
+[".oh-my-zsh"]
+type = "archive"
+url = "https://github.com/ohmyzsh/ohmyzsh/archive/b509b1c6ed0c1ba37de12cbd37f30b2b2f61193a.tar.gz"
+stripComponents = 1
+exact = true
+checksum.sha256 = "2c61648f01654f1782832c230007a48ce7c0475b4e190294af13cb2b568b1758"
+
+[".oh-my-zsh/custom/plugins/zsh-autosuggestions"]
+type = "archive"
+url = "https://github.com/zsh-users/zsh-autosuggestions/archive/85919cd1ffa7d2d5412f6d3fe437ebdbeeec4fc5.tar.gz"
+stripComponents = 1
+exact = true
+checksum.sha256 = "20665e469e720e674964a66854d5534b9af78cdfd438512746ecd1ade8e819ce"
+
+[".oh-my-zsh/custom/plugins/zsh-syntax-highlighting"]
+type = "archive"
+url = "https://github.com/zsh-users/zsh-syntax-highlighting/archive/e6683f20e5c38d3e5447f45845d04ddda75d0f23.tar.gz"
+stripComponents = 1
+exact = true
+checksum.sha256 = "6e8258a74e6f3cac03e1bb5ee72504bc4d819904e9aa742d62f60833168db265"
+
+[".tmux/plugins/tpm"]
+type = "archive"
+url = "https://github.com/tmux-plugins/tpm/archive/e261deb1b47614eed3400089ce7197dc68acc4eb.tar.gz"
+stripComponents = 1
+exact = true
+checksum.sha256 = "72d92c512270d4857e27519ac97b92a52cf149afe4d92f26860c710f60bbbe37"
+
+[".tmux/plugins/tmux-sensible"]
+type = "archive"
+url = "https://github.com/tmux-plugins/tmux-sensible/archive/25cb91f42d020f675bb0a2ce3fbd3a5d96119efa.tar.gz"
+stripComponents = 1
+exact = true
+checksum.sha256 = "0af1e1eb7139ded74fe03c1ebba7fb4533f5c7d345e42b73f718a9d822d88903"
+
+[".tmux/plugins/tmux-resurrect"]
+type = "archive"
+url = "https://github.com/tmux-plugins/tmux-resurrect/archive/cff343cf9e81983d3da0c8562b01616f12e8d548.tar.gz"
+stripComponents = 1
+exact = true
+checksum.sha256 = "9f1dda18554291ee7f8a0f499e2af90bbadc2ebceb7a995bb13b76529fe0c5c9"
+
+[".tmux/plugins/tmux-yank"]
+type = "archive"
+url = "https://github.com/tmux-plugins/tmux-yank/archive/acfd36e4fcba99f8310a7dfb432111c242fe7392.tar.gz"
+stripComponents = 1
+exact = true
+checksum.sha256 = "702c4f164fee51c70798264917e9c53854c2e357ddf6f1982ed89dba563d4e84"
+
+[".tmux/plugins/tmux-ssh-split"]
+type = "archive"
+url = "https://github.com/pschmitt/tmux-ssh-split/archive/0d951c01564f71c53206957edf527b8c7892857c.tar.gz"
+stripComponents = 1
+exact = true
+checksum.sha256 = "39ef8ade2af8cdcde2a38a07ff2f42858ba4fb192cf001918a64e865d0734790"
+
+[".vim/autoload/plug.vim"]
+type = "file"
+url = "https://raw.githubusercontent.com/junegunn/vim-plug/d80f495fabff8446972b8695ba251ca636a047b0/plug.vim"
+checksum.sha256 = "20b4c895f98d13848204698068c4dd031730d4e7c9c4b630d6273b9b9afcdcdb"

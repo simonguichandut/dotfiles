@@ -1,8 +1,8 @@
 # core edits (chezmoi)
-alias config='vim $CHEZMOI_SOURCE_DIR/dot_zshrc'
-alias vimconfig='vim $CHEZMOI_SOURCE_DIR/dot_vimrc'
-alias aliases='vim $CHEZMOI_SOURCE_DIR/dot_bash_aliases'
-alias functions='vim $CHEZMOI_SOURCE_DIR/dot_bash_functions'
+alias config='chezmoi edit ~/.zshrc.shared'
+alias vimconfig='chezmoi edit ~/.vimrc'
+alias aliases='chezmoi edit ~/.bash_aliases'
+alias functions='chezmoi edit ~/.bash_functions'
 
 # local
 alias local_aliases='vim ~/.bash_aliases_local'

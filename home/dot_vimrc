@@ -103,7 +103,7 @@ vmap gy "+y
 call plug#begin()
 
 " Plug 'tpope/vim-sensible'
-Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
-Plug 'junegunn/fzf.vim'
+Plug 'junegunn/fzf', { 'tag': 'v0.74.5', 'do': { -> fzf#install() } }
+Plug 'junegunn/fzf.vim', { 'commit': '023de3c0e158ff9c2b0992175af10be97c2f2158' }
 
 call plug#end()
